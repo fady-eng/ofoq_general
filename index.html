@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ثيم أفق</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loadingScreen" class="loading-screen">
+        <div class="loading-content">
+            <img src="LOGO.png" alt="Logo" class="loading-logo">
+            <p>جاري التحميل...</p>
+        </div>
+    </div>
+
+    <header>
+        <div class="container">
+            <div class="logo-section">
+                <img src="LOGO.png" alt="Logo" class="header-logo">
+                <h1>ثيم أفق</h1>
+            </div>
+            <nav class="main-nav">
+                <a href="#components">المكونات</a>
+                <a href="#pricing">الأسعار</a>
+                <a href="#faq">الأسئلة</a>
+                <a href="#support" class="support-link-nav">الدعم الفني</a>
+            </nav>
+            <div class="theme-toggle">
+                <input type="checkbox" id="theme-switch" />
+                <label for="theme-switch">الوضع الليلي</label>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <h2>مرحبا بكم في ثيم أفق</h2>
+                <p>اكتشف مجموعة مذهلة من المكونات التصميمية للويب</p>
+            </div>
+        </section>
+
+        <section class="components-section" id="components">
+            <div class="container">
+                <h2>مكونات التصميم</h2>
+                <div class="components-grid">
+                    <!-- Component 1 -->
+                    <div class="component-card" data-id="1">
+                        <img src="1.JPG" alt="بطاقة المنتج">
+                        <h3>بطاقة المنتج</h3>
+                        <p>بطاقات عرض منتجات احترافية</p>
+                    </div>
+
+                    <!-- Component 2 -->
+                    <div class="component-card" data-id="2">
+                        <img src="2.JPG" alt="فوتر المتجر">
+                        <h3>فوتر المتجر</h3>
+                        <p>تذييل احترافي للمتجر</p>
+                    </div>
+
+                    <!-- Component 3 -->
+                    <div class="component-card" data-id="3">
+                        <img src="3.JPG" alt="بطاقات مع تأثيرات">
+                        <h3>بطاقات مع تأثيرات</h3>
+                        <p>بطاقات تفاعلية بتأثيرات حركية</p>
+                    </div>
+
+                    <!-- Component 4 -->
+                    <div class="component-card" data-id="4">
+                        <img src="4.JPG" alt="بنر أفق">
+                        <h3>بنر أفق</h3>
+                        <p>بنر رئيسي عريض بخلفيات ملونة</p>
+                    </div>
+
+                    <!-- Component 5 -->
+                    <div class="component-card" data-id="5">
+                        <img src="5.JPG" alt="معرض أفق">
+                        <h3>معرض أفق</h3>
+                        <p>معرض صور متجاوب مع تأثيرات</p>
+                    </div>
+
+                    <!-- Component 6 -->
+                    <div class="component-card" data-id="6">
+                        <img src="6.JPG" alt="بنر مع مؤقت">
+                        <h3>بنر مع مؤقت</h3>
+                        <p>بنر عروض خاص مع ساعة عد</p>
+                    </div>
+
+                    <!-- Component 7 -->
+                    <div class="component-card" data-id="7">
+                        <img src="7.JPG" alt="إحصائيات">
+                        <h3>إحصائيات المتجر</h3>
+                        <p>أرقام مهمة عن المتجر</p>
+                    </div>
+
+                    <!-- Component 8 -->
+                    <div class="component-card" data-id="8">
+                        <img src="8.JPG" alt="تعريف">
+                        <h3>تعريف بالمتجر</h3>
+                        <p>قسم تعريفي عن قصة المتجر</p>
+                    </div>
+
+                    <!-- Component 9 -->
+                    <div class="component-card" data-id="9">
+                        <img src="9.JPG" alt="آراء">
+                        <h3>آراء العملاء</h3>
+                        <p>شهادات وتقييمات العملاء</p>
+                    </div>
+
+                    <!-- Component 10 -->
+                    <div class="component-card" data-id="10">
+                        <img src="10.JPG" alt="الأسئلة">
+                        <h3>الأسئلة الشائعة</h3>
+                        <p>أسئلة وأجوبة شاملة</p>
+                    </div>
+
+                    <!-- Component 11 -->
+                    <div class="component-card" data-id="11">
+                        <img src="11.JPG" alt="المتجر">
+                        <h3>واجهة المتجر</h3>
+                        <p>واجهة متجر احترافية كاملة</p>
+                    </div>
+
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Pricing Section -->
+        <section class="pricing-section" id="pricing">
+            <div class="container">
+                <div class="pricing-header">
+                    <h2>سعر ثيم أفق</h2>
+                    <p>احصل على كل المميزات برسم واحد</p>
+                </div>
+                <div class="pricing-content">
+                    <div class="pricing-card premium">
+                        <div class="price-badge">السعر الخاص</div>
+                        <h3>حزمة أفق الكاملة</h3>
+                        <div class="price-container">
+                            <span class="currency">ر.س</span>
+                            <span class="amount">300</span>
+                        </div>
+                        <p class="price-description">كل ما تحتاجه لإنشاء موقع احترافي</p>
+
+                        <div class="salla-integration">
+                            <p class="salla-text">متوفر على منصة سلة للتجارة الإلكترونية (لفترة محدودة - اعرض خاص)</p>
+                            <a href="https://salla.com" target="_blank" class="salla-button">
+                                <span class="salla-icon">🛍️</span>
+                                <span>اشتر من سلة</span>
+                            </a>
+                        </div>
+
+                        <div class="guarantee">
+                            <p>✅ ضمان استرجاع المال 100% خلال 30 يوم</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Promotional Banner -->
+        <section class="promo-banner">
+            <div class="promo-content">
+                <div class="promo-text">
+                    <h2>احصل على تنسيق مجاني للثيم على متجرك</h2>
+                    <p>لفترة محدودة فقط - لا تفوت هذه الفرصة الذهبية!</p>
+                    <div class="promo-features">
+                        <span class="feature-badge">✨ تنسيق احترافي</span>
+                        <span class="feature-badge">⚡ تثبيت سريع</span>
+                        <span class="feature-badge">🎨 دعم كامل</span>
+                    </div>
+                </div>
+                <div class="promo-timer">
+                    <div class="timer-item">
+                        <span class="timer-number" id="days">05</span>
+                        <span class="timer-label">أيام</span>
+                    </div>
+                    <div class="timer-item">
+                        <span class="timer-number" id="hours">12</span>
+                        <span class="timer-label">ساعات</span>
+                    </div>
+                    <div class="timer-item">
+                        <span class="timer-number" id="minutes">34</span>
+                        <span class="timer-label">دقائق</span>
+                    </div>
+                    <div class="timer-item">
+                        <span class="timer-number" id="seconds">56</span>
+                        <span class="timer-label">ثواني</span>
+                    </div>
+                </div>
+            </div>
+            <a href="#" class="promo-button">اطلب التنسيق الآن</a>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="faq-section" id="faq">
+            <div class="container">
+                <h2>الأسئلة الشائعة</h2>
+                <div class="faq-container">
+                    <div class="faq-item">
+                        <h3 class="faq-question">ما هو سعر الثيم؟</h3>
+                        <div class="faq-answer">
+                            <p>سعر ثيم أفق الآن 300 ريال سعودي فقط (بخصم خاص لفترة محدودة)، ويشمل:</p>
+                            <ul>
+                                <li>جميع مكونات التصميم الموضحة في المعرض</li>
+                                <li>كود مصدر نظيف ومنظم قابل للتخصيص</li>
+                                <li>توثيق شامل لإرشادات التثبيت والتخصيص</li>
+                                <li>تحديثات مجانية مدى الحياة</li>
+                                <li>دعم فني مجاني لمدة سنة كاملة</li>
+                            </ul>
+                            <p>هذا السعر يوفر قيمة كبيرة مقارنة بشراء المكونات بشكل منفصل، حيث تصل قيمة المكونات الفردية إلى أكثر من 800 ريال سعودي.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <h3 class="faq-question">لأي أنواع الأنشطة التجارية مناسب الثيم؟</h3>
+                        <div class="faq-answer">
+                            <p>الثيم مصمم ليكون متعدد الاستخدامات ومناسب لأنواع متعددة من الأنشطة التجارية، بما في ذلك:</p>
+                            <ul>
+                                <li><strong>مواقع التجارة الإلكترونية:</strong> متجر إلكتروني متكامل مع عرض المنتجات وسلة التسوق</li>
+                                <li><strong>portfolios الإبداعية:</strong> عارض أعمال للمصممين والمطورين والإبداعيين</li>
+                                <li><strong>مواقع الشركات والمؤسسات:</strong> موقع تعريفي شامل للشركات بمختلف أحجامها</li>
+                                <li><strong>مواقع الخدمات والاستشارات:</strong> مواقع لعرض الخدمات والخبرات المتخصصة</li>
+                                <li><strong>مواقع المدونات والمحتوى:</strong> منصة مثالية لنشر المقالات والمحتوى</li>
+                                <li><strong>مواقع التعليم والتدريب:</strong> منصات للدورات التدريبية والمواد التعليمية</li>
+                                <li><strong>مواقع المطاعم والمقاهي:</strong> مواقع لعرض القائمة وحجز الطاولات</li>
+                            </ul>
+                            <p>يمكن تخصيص الثيم بسهولة ليناسب متطلبات أي نشاط تجاري آخر.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <h3 class="faq-question">هل يتوفر الدعم الفني بعد الشراء؟</h3>
+                        <div class="faq-answer">
+                            <p>نعم، يتوفر دعم فني مجاني لمدة سنة كاملة من تاريخ الشراء، ويشمل:</p>
+                            <ul>
+                                <li>مساعدة في تثبيت الثيم على منصتك الإلكترونية</li>
+                                <li>إرشادات خطوة بخطوة لتخصيص الثيم حسب احتياجاتك</li>
+                                <li>حل المشاكل التقنية التي قد تواجهك أثناء الاستخدام</li>
+                                <li>تحديثات دورية لتحسين الأداء وإصلاح الأخطاء</li>
+                                <li>إمكانية طلب ميزات جديدة خلال فترة الدعم</li>
+                            </ul>
+                            <p>يمكن التواصل مع فريق الدعم من خلال:</p>
+                            <ul>
+                                <li>البريد الإلكتروني: fadyezzat09@gmail.com</li>
+                                <li>الواتساب: +966 542 686 053</li>
+                            </ul>
+                            <p>أوقات الاستجابة: خلال 24 ساعة عمل في أيام الدوام الرسمي.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <h3 class="faq-question">هل يمكن تخصيص الثيم حسب احتياجاتي؟</h3>
+                        <div class="faq-answer">
+                            <p>نعم، الثيم مصمم ليكون قابلًا للتخصيص بالكامل. يمكنك تعديل:</p>
+                            <ul>
+                                <li><strong>الألوان:</strong> تغيير لوحة الألوان الرئيسية والثانوية لتناسب هوية علامتك التجارية</li>
+                                <li><strong>الخطوط:</strong> استخدام خطوط مختلفة من مكتبة Google Fonts</li>
+                                <li><strong>التخطيط:</strong> تعديل تخطيط الصفحات والأقسام حسب الحاجة</li>
+                                <li><strong>المكونات:</strong> إضافة أو إزالة مكونات التصميم حسب متطلبات مشروعك</li>
+                                <li><strong>الوظائف:</strong> دمج وظائف إضافية باستخدام JavaScript</li>
+                            </ul>
+                            <p>يوفر الثيم ملفات مصدر منظمة ووثائق تفصيلية لتسهيل عملية التخصيص حتى للمستخدمين ذوي الخبرة المتوسطة.</p>
+                            <p>للمستخدمين غير المتمكنين تقنيًا، نوفر خدمة تخصيص إضافية برسوم مناسبة.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <h3 class="faq-question">هل يتوافق الثيم مع الهواتف المحمولة؟</h3>
+                        <div class="faq-answer">
+                            <p>نعم، الثيم متجاوب بالكامل مع جميع أحجام الشاشات بما في ذلك:</p>
+                            <ul>
+                                <li>الهواتف الذكية (من 320px وحتى 768px)</li>
+                                <li>الأجهزة اللوحية (من 768px وحتى 1024px)</li>
+                                <li>الحواسيب المكتبية (من 1024px فما فوق)</li>
+                            </ul>
+                            <p>تم اختبار الثيم على الأجهزة التالية:</p>
+                            <ul>
+                                <li>iPhone (جميع النماذج من iPhone 8 فما فوق)</li>
+                                <li>أجهزة Android (Samsung Galaxy, Google Pixel, etc.)</li>
+                                <li>iPad و iPad Pro</li>
+                                <li>أجهزة Android Tablets</li>
+                                <li>جميع أحجام شاشات الحواسيب المكتبية</li>
+                            </ul>
+                            <p>المزايا في التصميم المتجاوب:</p>
+                            <ul>
+                                <li>تغيير تخطيط العناصر تلقائيًا حسب حجم الشاشة</li>
+                                <li>تحميل الصور بحجم مناسب لتقليل استهلاك البيانات</li>
+                                <li>خطوط تتكيف مع أحجام الشاشات المختلفة</li>
+                                <li>عناصر تحكم ملائمة للمس على الشاشات اللمسية</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Support Contact Section -->
+        <section class="support-section" id="support">
+            <div class="container">
+                <div class="support-header">
+                    <h2>قسم الدعم الفني</h2>
+                    <p class="support-subtitle">نحن هنا لمساعدتك في أي وقت - تواصل معنا الآن</p>
+                </div>
+                
+                <div class="support-grid">
+                    <!-- Contact Methods -->
+                    <div class="support-card contact-methods">
+                        <h3>طرق التواصل</h3>
+                        <div class="contact-method">
+                            <div class="method-icon whatsapp-icon">📱</div>
+                            <div class="method-info">
+                                <h4>واتساب</h4>
+                                <a href="https://wa.me/966542686053" target="_blank">+966 542 686 053</a>
+                                <p class="method-description">تواصل فوري - الرد خلال دقائق</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-method">
+                            <div class="method-icon email-icon">📧</div>
+                            <div class="method-info">
+                                <h4>البريد الإلكتروني</h4>
+                                <a href="mailto:fadyezzat09@gmail.com">fadyezzat09@gmail.com</a>
+                                <p class="method-description">للاستفسارات التفصيلية - الرد خلال 24 ساعة</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-method">
+                            <div class="method-icon phone-icon">📞</div>
+                            <div class="method-info">
+                                <h4>الهاتف</h4>
+                                <a href="tel:+966542686053">+966 542 686 053</a>
+                                <p class="method-description">للدعم الصوتي المباشر</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Support Hours -->
+                    <div class="support-card support-hours-card">
+                        <h3>ساعات العمل</h3>
+                        <div class="hours-info">
+                            <div class="hour-item">
+                                <span class="day">السبت - الخميس</span>
+                                <span class="time">9:00 صباحاً - 6:00 مساءً</span>
+                            </div>
+                            <div class="hour-item weekend">
+                                <span class="day">الجمعة</span>
+                                <span class="time">مغلق</span>
+                            </div>
+                        </div>
+                        
+                        <div class="support-stats">
+                            <div class="stat-item">
+                                <div class="stat-number">⚡</div>
+                                <div class="stat-label">رد سريع</div>
+                                <div class="stat-value">خلال دقائق</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number">✅</div>
+                                <div class="stat-label">معدل الرضا</div>
+                                <div class="stat-value">98%</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number">🎯</div>
+                                <div class="stat-label">حل المشاكل</div>
+                                <div class="stat-value">24 ساعة</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Support Features -->
+                    <div class="support-card support-features">
+                        <h3>خدمات الدعم المتوفرة</h3>
+                        <ul class="features-list">
+                            <li>
+                                <span class="feature-icon">🛠️</span>
+                                <span>مساعدة في التثبيت والإعداد</span>
+                            </li>
+                            <li>
+                                <span class="feature-icon">🎨</span>
+                                <span>دعم التخصيص والتعديلات</span>
+                            </li>
+                            <li>
+                                <span class="feature-icon">🐛</span>
+                                <span>حل المشاكل التقنية</span>
+                            </li>
+                            <li>
+                                <span class="feature-icon">📚</span>
+                                <span>إرشادات الاستخدام الشاملة</span>
+                            </li>
+                            <li>
+                                <span class="feature-icon">🔄</span>
+                                <span>تحديثات مجانية مدى الحياة</span>
+                            </li>
+                            <li>
+                                <span class="feature-icon">💡</span>
+                                <span>استشارات تقنية مجانية</span>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Quick Contact Form -->
+                    <div class="support-card quick-contact">
+                        <h3>تواصل سريع</h3>
+                        <p class="quick-contact-intro">لديك سؤال سريع؟ اختر طريقة التواصل المفضلة:</p>
+                        <div class="quick-contact-buttons">
+                            <a href="https://wa.me/966542686053?text=مرحباً، أحتاج مساعدة في" target="_blank" class="quick-btn whatsapp-btn">
+                                <span class="btn-icon">💬</span>
+                                <span class="btn-text">دردشة واتساب</span>
+                            </a>
+                            <a href="mailto:fadyezzat09@gmail.com?subject=استفسار عن ثيم أفق" class="quick-btn email-btn">
+                                <span class="btn-icon">✉️</span>
+                                <span class="btn-text">إرسال بريد</span>
+                            </a>
+                            <a href="tel:+966542686053" class="quick-btn phone-btn">
+                                <span class="btn-icon">📞</span>
+                                <span class="btn-text">اتصال مباشر</span>
+                            </a>
+                        </div>
+                        
+                        <div class="support-note">
+                            <p>💼 <strong>دعم احترافي:</strong> فريقنا متخصص ومستعد لمساعدتك</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Modal for component details -->
+        <div id="componentModal" class="modal">
+            <div class="modal-content">
+                <span class="close">&times;</span>
+                <img id="modalImage" src="" alt="">
+                <h2 id="modalTitle"></h2>
+                <p id="modalDescription"></p>
+            </div>
+        </div>
+    </main>
+
+    <!-- Decorative wavy border -->
+    <div class="wave-divider"></div>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>ثيم أفق</h3>
+                    <p>مجموعة مذهلة من مكونات التصميم للويب مع دعم كامل للوضع الليلي والأنماط المتقدمة. نقدم حلول تصميم متميزة تناسب جميع أنواع الأنشطة التجارية.</p>
+                    <div class="social-links">
+                        <a href="https://facebook.com/horizontheme" target="_blank" aria-label="فيسبوك">f</a>
+                        <a href="https://wa.me/966123456789" target="_blank" aria-label="واتساب">w</a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>روابط سريعة</h3>
+                    <ul>
+                        <li><a href="#components">المكونات</a></li>
+                        <li><a href="#pricing">الأسعار</a></li>
+                        <li><a href="#features">المميزات</a></li>
+                        <li><a href="#faq">الأسئلة الشائعة</a></li>
+                        <li><a href="#support">الدعم</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>معلومات الاتصال</h3>
+                    <p>📧 fadyezzat09@gmail.com</p>
+                    <p>📞 +966 542 686 053</p>
+                    <p>🏢 الرياض، المملكة العربية السعودية</p>
+                    <p>🕒 الدوام: 9:00 صباحاً - 6:00 مساءً</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 ثيم أفق. جميع الحقوق محفوظة. | تم التطوير بحب لتقديم أفضل تجربة تصميم</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
